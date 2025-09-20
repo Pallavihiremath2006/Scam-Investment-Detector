@@ -1,0 +1,1 @@
+# Scam-Investment-Detector
